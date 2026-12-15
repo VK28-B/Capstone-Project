@@ -1,0 +1,64 @@
+==============================================================================
+MOCK_LLM = 0 (real LLM)
+==============================================================================
+
+--- example 1 ---
+query    : How much does the Zepto Pass membership cost and what does it include?
+intent   : policy_question
+retrieved:
+   doc_03::chunk_0  sim=0.7484  (Membership Tiers)
+   doc_01::chunk_0  sim=0.5043  (Delivery Policy)
+   doc_07::chunk_0  sim=0.4851  (Gift Cards)
+response :
+{
+  "answer": "Zepto Pass costs INR 49 per month and includes free standard delivery on all orders plus 5% off select categories.",
+  "sources": [
+    "doc_03::chunk_0"
+  ],
+  "confidence": 0.95
+}
+
+--- example 2 ---
+query    : What is the refund timeline if I return a damaged grocery item?
+intent   : policy_question
+retrieved:
+   doc_02::chunk_0  sim=0.7100  (Returns & Refunds)
+   doc_02::chunk_1  sim=0.5251  (Returns & Refunds)
+   doc_06::chunk_0  sim=0.4396  (Damaged or Missing Items)
+response :
+{
+  "answer": "Refunds for damaged grocery items are credited to the original payment method within 3–5 business days, or instantly to the Zepto wallet if you choose wallet credit.",
+  "sources": [
+    "doc_02::chunk_1"
+  ],
+  "confidence": 0.95
+}
+
+--- example 3 ---
+query    : Who won the 2018 FIFA World Cup?
+intent   : general_question
+retrieved: (none - direct_answer path)
+response :
+{
+  "answer": "I’m sorry, but I can only help with Zepto policy questions.",
+  "sources": [],
+  "confidence": 0.9
+}
+
+--- example 4 ---
+query    : Can you recommend a good science fiction novel?
+intent   : general_question
+retrieved: (none - direct_answer path)
+response :
+{
+  "answer": "I’m sorry, but I can only help with Zepto policy questions such as delivery, returns, refunds, membership, tracking, cancellation, gift cards, and support hours.",
+  "sources": [],
+  "confidence": 0.9
+}
+
+saved -> demo_transcripts.json
+
+[stderr]
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 103/103 [00:00<00:00, 2049.39it/s]

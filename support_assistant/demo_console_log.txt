@@ -1,0 +1,64 @@
+==============================================================================
+MOCK_LLM = 1 (deterministic mock)
+==============================================================================
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1375.27it/s]
+
+--- example 1 ---
+query    : How much does the Zepto Pass membership cost and what does it include?
+intent   : policy_question
+retrieved:
+   doc_03::chunk_0  sim=0.7484  (Membership Tiers)
+   doc_01::chunk_0  sim=0.5043  (Delivery Policy)
+   doc_07::chunk_0  sim=0.4851  (Gift Cards)
+response :
+{
+  "answer": "Based on the retrieved context: Zepto offers three account tiers: Basic (free, default tier, standard delivery fees apply), Zepto Pass (INR 49 per month, free standard delivery on all orders and 5% off select categories), and Zepto",
+  "sources": [
+    "doc_03::chunk_0",
+    "doc_01::chunk_0",
+    "doc_07::chunk_0"
+  ],
+  "confidence": 1.0
+}
+
+--- example 2 ---
+query    : What is the refund timeline if I return a damaged grocery item?
+intent   : policy_question
+retrieved:
+   doc_02::chunk_0  sim=0.7100  (Returns & Refunds)
+   doc_02::chunk_1  sim=0.5251  (Returns & Refunds)
+   doc_06::chunk_0  sim=0.4396  (Damaged or Missing Items)
+response :
+{
+  "answer": "Based on the retrieved context: Grocery and perishable items may be reported for a return within 24 hours of delivery if damaged, spoiled, or incorrect; non-perishable packaged items may be returned within 7 days of delivery in unop",
+  "sources": [
+    "doc_02::chunk_0",
+    "doc_02::chunk_1",
+    "doc_06::chunk_0"
+  ],
+  "confidence": 1.0
+}
+
+--- example 3 ---
+query    : Who won the 2018 FIFA World Cup?
+intent   : general_question
+retrieved: (none - direct_answer path)
+response :
+{
+  "answer": "I can only answer questions about Zepto policies right now.",
+  "sources": [],
+  "confidence": 1.0
+}
+
+--- example 4 ---
+query    : Can you recommend a good science fiction novel?
+intent   : general_question
+retrieved: (none - direct_answer path)
+response :
+{
+  "answer": "I can only answer questions about Zepto policies right now.",
+  "sources": [],
+  "confidence": 1.0
+}
+
+saved -> demo_transcripts.json

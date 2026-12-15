@@ -1,0 +1,56 @@
+{
+  "calls": [
+    {
+      "request": {
+        "query": "How much does the Zepto Pass membership cost and what does it include?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "Zepto Pass costs INR 49 per month and includes free standard delivery on all orders plus 5% off select categories.",
+        "sources": [
+          "doc_03::chunk_0"
+        ],
+        "confidence": 0.95
+      }
+    },
+    {
+      "request": {
+        "query": "Who won the 2018 FIFA World Cup?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "I’m sorry, but I can only help with Zepto policy questions.",
+        "sources": [],
+        "confidence": 0.9
+      }
+    }
+  ],
+  "debug": {
+    "query": "How much does the Zepto Pass membership cost and what does it include?",
+    "intent": "policy_question",
+    "retrieved": [
+      {
+        "chunk_id": "doc_03::chunk_0",
+        "title": "Membership Tiers",
+        "similarity": 0.7484
+      },
+      {
+        "chunk_id": "doc_01::chunk_0",
+        "title": "Delivery Policy",
+        "similarity": 0.5043
+      },
+      {
+        "chunk_id": "doc_07::chunk_0",
+        "title": "Gift Cards",
+        "similarity": 0.4851
+      }
+    ],
+    "response": {
+      "answer": "Zepto Pass costs INR 49 per month and includes free standard delivery on all orders plus 5% off select categories.",
+      "sources": [
+        "doc_03::chunk_0"
+      ],
+      "confidence": 0.95
+    }
+  }
+}

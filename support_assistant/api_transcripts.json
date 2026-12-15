@@ -1,0 +1,60 @@
+{
+  "calls": [
+    {
+      "request": {
+        "query": "How much does the Zepto Pass membership cost and what does it include?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "Based on the retrieved context: Zepto offers three account tiers: Basic (free, default tier, standard delivery fees apply), Zepto Pass (INR 49 per month, free standard delivery on all orders and 5% off select categories), and Zepto",
+        "sources": [
+          "doc_03::chunk_0",
+          "doc_01::chunk_0",
+          "doc_07::chunk_0"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "request": {
+        "query": "Who won the 2018 FIFA World Cup?"
+      },
+      "status": 200,
+      "response": {
+        "answer": "I can only answer questions about Zepto policies right now.",
+        "sources": [],
+        "confidence": 1.0
+      }
+    }
+  ],
+  "debug": {
+    "query": "How much does the Zepto Pass membership cost and what does it include?",
+    "intent": "policy_question",
+    "retrieved": [
+      {
+        "chunk_id": "doc_03::chunk_0",
+        "title": "Membership Tiers",
+        "similarity": 0.7484
+      },
+      {
+        "chunk_id": "doc_01::chunk_0",
+        "title": "Delivery Policy",
+        "similarity": 0.5043
+      },
+      {
+        "chunk_id": "doc_07::chunk_0",
+        "title": "Gift Cards",
+        "similarity": 0.4851
+      }
+    ],
+    "response": {
+      "answer": "Based on the retrieved context: Zepto offers three account tiers: Basic (free, default tier, standard delivery fees apply), Zepto Pass (INR 49 per month, free standard delivery on all orders and 5% off select categories), and Zepto",
+      "sources": [
+        "doc_03::chunk_0",
+        "doc_01::chunk_0",
+        "doc_07::chunk_0"
+      ],
+      "confidence": 1.0
+    }
+  }
+}
