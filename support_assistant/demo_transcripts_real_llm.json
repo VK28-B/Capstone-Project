@@ -1,0 +1,72 @@
+[
+  {
+    "query": "How much does the Zepto Pass membership cost and what does it include?",
+    "intent": "policy_question",
+    "retrieved": [
+      {
+        "chunk_id": "doc_03::chunk_0",
+        "similarity": 0.7484
+      },
+      {
+        "chunk_id": "doc_01::chunk_0",
+        "similarity": 0.5043
+      },
+      {
+        "chunk_id": "doc_07::chunk_0",
+        "similarity": 0.4851
+      }
+    ],
+    "response": {
+      "answer": "Zepto Pass costs INR 49 per month and includes free standard delivery on all orders plus 5% off select categories.",
+      "sources": [
+        "doc_03::chunk_0"
+      ],
+      "confidence": 0.95
+    }
+  },
+  {
+    "query": "What is the refund timeline if I return a damaged grocery item?",
+    "intent": "policy_question",
+    "retrieved": [
+      {
+        "chunk_id": "doc_02::chunk_0",
+        "similarity": 0.71
+      },
+      {
+        "chunk_id": "doc_02::chunk_1",
+        "similarity": 0.5251
+      },
+      {
+        "chunk_id": "doc_06::chunk_0",
+        "similarity": 0.4396
+      }
+    ],
+    "response": {
+      "answer": "Refunds for damaged grocery items are credited to the original payment method within 3–5 business days, or instantly to the Zepto wallet if you choose wallet credit.",
+      "sources": [
+        "doc_02::chunk_1"
+      ],
+      "confidence": 0.95
+    }
+  },
+  {
+    "query": "Who won the 2018 FIFA World Cup?",
+    "intent": "general_question",
+    "retrieved": [],
+    "response": {
+      "answer": "I’m sorry, but I can only help with Zepto policy questions.",
+      "sources": [],
+      "confidence": 0.9
+    }
+  },
+  {
+    "query": "Can you recommend a good science fiction novel?",
+    "intent": "general_question",
+    "retrieved": [],
+    "response": {
+      "answer": "I’m sorry, but I can only help with Zepto policy questions such as delivery, returns, refunds, membership, tracking, cancellation, gift cards, and support hours.",
+      "sources": [],
+      "confidence": 0.9
+    }
+  }
+]
