@@ -1,0 +1,23 @@
+[1/4] discovering categories ...
+[2/4] scraping categories ...
+    Fiction             65 books over 4 page(s)
+    Mystery             32 books over 2 page(s)
+    Classics            19 books over 1 page(s)
+    Travel              11 books over 1 page(s)
+    Science Fiction     16 books over 1 page(s)
+  -> 143 raw rows saved to outputs\books_raw.csv
+[3/4] cleaning + converting (1 GBP = 105.50 INR) ...
+  [clean] 143 scraped rows -> 143 clean rows (0 dropped as duplicates/invalid)
+  [clean] dtype check: {'title': 'string', 'price_gbp': 'float64', 'price_inr': 'float64', 'rating': 'int64', 'in_stock': 'bool', 'category': 'str'}
+[4/4] loading SQLite ...
+  [db] wrote 143 books across 5 categories -> zepto_books.db
+  [db] integrity check: ok
+  [db] foreign-key check: ok
+
+summary
+  rows            : 143
+  categories      : 5 -> ['Classics', 'Fiction', 'Mystery', 'Science Fiction', 'Travel']
+  rating mean     : 2.90
+  in-stock share  : 100.0%
+  price_gbp range : GBP 10.60 - GBP 59.98 (median GBP 35.28)
+  price_inr range : INR 1,118.30 - INR 6,327.89
